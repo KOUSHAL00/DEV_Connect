@@ -1,0 +1,33 @@
+cron jobs package  for scheduling tasks in node
+ex:
+send mail for every login
+send mail for newyear ..
+trailcheck website :crontab guru 
+
+to handle dates 
+date-fns package
+
+for tasks-queues for node
+
+bee queue
+bull 
+
+payment integration
+
+API s
+1. create a order 
+2.create a payment
+
+
+when you enter paynow button call to backend create order,backend has sceretkey to access razorpay it sends sceretkey+create_order to razorpay it returns order id,
+it is sended to frontend, a pop up will open and razorpay will redirect to payment page
+when payment is done ,the razorpay webhook calls the backend and backend updates the order status,
+frontend sends a request to backend to get the order status and frontend will display the status
+
+
+
+socket.io
+
+low-latency
+bi directional 
+event based
